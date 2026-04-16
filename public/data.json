@@ -1,0 +1,124 @@
+{
+  "friends": [
+    {
+      "id": 1,
+      "name": "David Kim",
+      "last_contact": "62d ago",
+      "tags": ["WORK"],
+      "status": "Almost Due",
+      "statusColor": "bg-orange-400",
+      "image": "https://i.pravatar.cc/150?u=david",
+      "next_due_date": "2026-05-15"
+    },
+    {
+      "id": 2,
+      "name": "Emma Wilson",
+      "last_contact": "62d ago",
+      "tags": ["FAMILY"],
+      "status": "Overdue",
+      "statusColor": "bg-red-500",
+      "image": "https://i.pravatar.cc/150?u=emma",
+      "next_due_date": "2026-07-31"
+    },
+    {
+      "id": 3,
+      "name": "Lisa Nakamura",
+      "last_contact": "62d ago",
+      "tags": ["WORK"],
+      "status": "Overdue",
+      "statusColor": "bg-red-500",
+      "image": "https://i.pravatar.cc/150?u=lisa",
+      "next_due_date": "2026-06-31"
+    },
+    {
+      "id": 4,
+      "name": "James Wright",
+      "last_contact": "62d ago",
+      "tags": ["HOBBY", "TRAVEL"],
+      "status": "Overdue",
+      "statusColor": "bg-red-500",
+      "image": "https://i.pravatar.cc/150?u=james",
+      "next_due_date": "2026-04-20"
+    },
+    {
+      "id": 5,
+      "name": "Sarah Chen",
+      "last_contact": "45d ago",
+      "tags": ["WORK"],
+      "status": "Overdue",
+      "statusColor": "bg-red-500",
+      "image": "https://i.pravatar.cc/150?u=sarah",
+      "next_due_date": "2026-04-18"
+    },
+    {
+      "id": 6,
+      "name": "Marcus Jones",
+      "last_contact": "30d ago",
+      "tags": ["FAMILY"],
+      "status": "On-Track",
+      "statusColor": "bg-emerald-700",
+      "image": "https://i.pravatar.cc/150?u=marcus",
+      "next_due_date": "2026-05-12"
+    },
+    {
+      "id": 7,
+      "name": "Elena Rodriguez",
+      "last_contact": "12d ago",
+      "tags": ["WORK"],
+      "status": "On-Track",
+      "statusColor": "bg-emerald-700",
+      "image": "https://i.pravatar.cc/150?u=elena",
+      "next_due_date": "2026-03-01"
+    },
+    {
+      "id": 8,
+      "name": "Liam O’Connor",
+      "last_contact": "5d ago",
+      "tags": ["HOBBY", "TRAVEL"],
+      "status": "Almost Due",
+      "statusColor": "bg-orange-400",
+      "image": "https://i.pravatar.cc/150?u=liam",
+      "next_due_date": "2026-05-12"
+    },
+    {
+      "id": 9,
+      "name": "Anya Ivanova",
+      "last_contact": "18d ago",
+      "tags": ["WORK"],
+      "status": "Almost Due",
+      "statusColor": "bg-orange-400",
+      "image": "https://i.pravatar.cc/150?u=anya",
+      "next_due_date": "2026-05-12"
+    },
+    {
+      "id": 10,
+      "name": "Omar Al-Farsi",
+      "last_contact": "60d ago",
+      "tags": ["FAMILY"],
+      "status": "Overdue",
+      "statusColor": "bg-red-500",
+      "image": "https://i.pravatar.cc/150?u=omar",
+      "next_due_date": "2026-04-29"
+    },
+    {
+      "id": 11,
+      "name": "Sofia Rossi",
+      "last_contact": "2d ago",
+      "tags": ["WORK"],
+      "status": "On-Track",
+      "statusColor": "bg-emerald-700",
+      "image": "https://i.pravatar.cc/150?u=sofia",
+      "next_due_date": "2026-03-01"
+    },
+    {
+      "id": 12,
+      "name": "Ben Thompson",
+      "last_contact": "14d ago",
+      "tags": ["HOBBY"],
+      "status": "On-Track",
+      "statusColor": "bg-emerald-700",
+      "image": "https://i.pravatar.cc/150?u=ben",
+      "next_due_date": "2026-04-29"
+    }
+  ]
+}
